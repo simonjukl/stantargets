@@ -1,6 +1,6 @@
 # stantargets development version
 
-
+* Keep CmdStan output files if the user sets `output_dir` (@simonjukl).
 
 # stantargets 0.1.3
 
