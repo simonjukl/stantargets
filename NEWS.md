@@ -1,6 +1,6 @@
 # stantargets development version
 
-
+* Use the `resources`, `storage`, and `retrieval` arguments of `tar_stan_summary()` (@simonjukl).
 
 # stantargets 0.1.3
 
