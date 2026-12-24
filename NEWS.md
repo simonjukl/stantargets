@@ -1,6 +1,6 @@
 # stantargets development version
 
-
+* Use `format_df` and `repository` in the combined targets of `tar_stan_*_rep_*()` functions (@simonjukl).
 
 # stantargets 0.1.3
 
