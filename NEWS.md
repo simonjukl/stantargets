@@ -1,6 +1,6 @@
 # stantargets development version
 
-
+* Recompile only once per model in `tar_stan_*_rep_*()` functions if `force_recompile = TRUE` (@simonjukl).
 
 # stantargets 0.1.3
 
