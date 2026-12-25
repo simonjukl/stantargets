@@ -2,6 +2,7 @@
 
 * Require `cmdstanr` >= 1.0.0, R >= 4.0.0, and CmdStan >= 2.37.0 (@simonjukl).
 * Deprecate and ignore `save_latent_dynamics` in `tar_stan_mle()`, `tar_stan_mle_rep_draws()`, and `tar_stan_mle_rep_summary()` because `cmdstanr` 1.0.0 removed it from `$optimize()` (@simonjukl).
+* Recompile only once per model in `tar_stan_*_rep_*()` functions if `force_recompile = TRUE` (@simonjukl).
 
 # stantargets 0.1.3
 
