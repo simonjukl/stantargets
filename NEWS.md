@@ -4,6 +4,7 @@
 * Deprecate and ignore `save_latent_dynamics` in `tar_stan_mle()`, `tar_stan_mle_rep_draws()`, and `tar_stan_mle_rep_summary()` because `cmdstanr` 1.0.0 removed it from `$optimize()` (@simonjukl).
 * Recompile only once per model in `tar_stan_*_rep_*()` functions if `force_recompile = TRUE` (@simonjukl).
 * Avoid invalid Stan seeds if `seed` is large or `tar_option_get("seed")` is `NA` (@simonjukl).
+* Keep CmdStan output files if the user sets `output_dir` (@simonjukl).
 
 # stantargets 0.1.3
 
