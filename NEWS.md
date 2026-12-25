@@ -6,6 +6,7 @@
 * Avoid invalid Stan seeds if `seed` is large or `tar_option_get("seed")` is `NA` (@simonjukl).
 * Keep CmdStan output files if the user sets `output_dir` (@simonjukl).
 * Avoid joining R objects such as `pi` as true parameter values if they are missing from `.join_data` (@simonjukl).
+* Use the `resources`, `storage`, and `retrieval` arguments of `tar_stan_summary()` (@simonjukl).
 
 # stantargets 0.1.3
 
