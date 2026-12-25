@@ -7,6 +7,7 @@
 * Keep CmdStan output files if the user sets `output_dir` (@simonjukl).
 * Avoid joining R objects such as `pi` as true parameter values if they are missing from `.join_data` (@simonjukl).
 * Use the `resources`, `storage`, and `retrieval` arguments of `tar_stan_summary()` (@simonjukl).
+* Use `format_df` and `repository` in the combined targets of `tar_stan_*_rep_*()` functions (@simonjukl).
 
 # stantargets 0.1.3
 
