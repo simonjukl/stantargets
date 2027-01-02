@@ -1,6 +1,7 @@
 # stantargets development version
 
 * Avoid joining R objects such as `pi` as true parameter values if they are missing from `.join_data` (#79, @simonjukl).
+* Avoid invalid Stan seeds if `seed` is large or `tar_option_get("seed")` is `NA` (#77, @simonjukl).
 * Require `cmdstanr` >= 1.0.0, R >= 4.0.0, and CmdStan >= 2.37.0 (@simonjukl).
 * Deprecate and ignore `save_latent_dynamics` in `tar_stan_mle()`, `tar_stan_mle_rep_draws()`, and `tar_stan_mle_rep_summary()` because `cmdstanr` 1.0.0 removed it from `$optimize()` (@simonjukl).
 
