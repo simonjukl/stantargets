@@ -441,6 +441,6 @@ tar_stan_vb_rep_run_rep <- function(
     seed = stan_seed,
     transform = transform
   )
-  remove_temp_files(fit)
+  remove_temp_files(fit, output_dir)
   out
 }
