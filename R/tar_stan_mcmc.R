@@ -525,6 +525,6 @@ tar_stan_mcmc_run <- function(
   try(fit$sampler_diagnostics(inc_warmup = inc_warmup), silent = TRUE)
   try(fit$init(), silent = TRUE)
   try(fit$profiles(), silent = TRUE)
-  remove_temp_files(fit, output_dir)
+  remove_temp_files(fit)
   fit
 }

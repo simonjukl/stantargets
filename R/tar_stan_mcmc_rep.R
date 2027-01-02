@@ -567,6 +567,6 @@ tar_stan_mcmc_rep_run_rep <- function(
     data_copy = data_copy,
     seed = stan_seed
   )
-  remove_temp_files(fit, output_dir)
+  remove_temp_files(fit)
   out
 }
